@@ -1,0 +1,15 @@
+Basic classes: Basic types are used within scripts and within other classes. The most basic of these types are the alphanumeric types: real, int, string, and alpha (char). Besides those types, there are array types FreeArray and FixedArray, where the type of the object contained array is not fixed and fixed, respectively. In addition to those, there is a Table class, which consists of key, value pairs and a sequence class which is essentially a fixed array with a step size variable associated with it.
+
+Dictionary Item: Dictionary classes are implementations of common language related classes such as word, sentence, and phraseme. Broadly, they consist of three different types of classes: dictionary, dictionary items with attributes and dictionary items without attributes. The Dictionary class specifies the dictionary that a certain item belongs to. Not all items belong to a particular dictionary, however.
+
+Attribute: Information about a particular dictionary item. There are four basic classes of attributes category, transcript, relation, and description. Instants of attributes implement various qualities such as a particular instance of a category could be noun. Each Attribute object contains an attribute type which specifies the user-defined class of the attribute.
+
+Attribute Type: Attribute types specify what the class of a particular attribute is. These four attribute types can define a wide array of qualities for a particular dictionary item. For example, one instance of CategoryType can be used to specify “part of speech”, while another could be used to specify a phonetic class such as fricative or vowel. Also, for DescriptionType one instance of attribute type of DescriptionType could be “definition” and another could be “usage”. The descriptions that contain the object “definition”, thus would specify a definition for a word.
+
+Function: Function is an object that contains a script to be executed and executes it. While the tokenization and parsing are done in the function class, interpretation of the operations is primarily done within instantiations of other classes. This is to make classes more self-contained.
+
+Module: Modules are classes that can add external functionality to scripts. As the scripting language is only meant to be used minimally, modules can be made to implement extra functionality that can be specialized processing such as signal processing or artificial intelligence. They can also call programs written in languages other than C++ or C. Modules can be called from inside a script.
+
+Media: Information about a media object to be shown/played such as audio or video and its path. There are two different types of media classes dynamic (those with a time component) and static. These classes are a type of dictionary item can be linked to other dictionary items through relation types or categories.
+
+UI: User interface classes are classes such as button, audio, video that interact with the user. Some of these classes are made to execute media items. However, they do not contain information about the media item themselves.
