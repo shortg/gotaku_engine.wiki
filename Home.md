@@ -2,3 +2,5 @@
   There are two primary goals for Gotaku engine: 1) enhance or promote language education, 2) promote CALL research.  While Gotaku Engine is provided under a modified BSD license so it can be used in both academic and commercial applications, presently the interface functionality provided makes use of Qt so a Qt license will be needed to develop commercial software unless the interface functionality is changed to make use of another GUI library.
 
 [System Design](https://github.com/shortg/gotaku_engine/wiki/_System-Design)
+
+[Introduction](https://github.com/shortg/gotaku_engine/wiki/_Introduction)
