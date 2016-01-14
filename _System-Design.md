@@ -4,4 +4,4 @@ Gotaku Engine consists of 4 different components: creator, engine, xml definitio
 
 [Base Class Function](https://github.com/shortg/gotaku_engine/wiki/_Base-Class-Function-Overview)
 
-[https://github.com/shortg/gotaku_engine/wiki/_SQL-and-XML](SQL and XML representation)
+[SQL and XML Representation](https://github.com/shortg/gotaku_engine/wiki/_SQL-and-XML)
